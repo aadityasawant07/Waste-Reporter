@@ -16,7 +16,7 @@ A simple Flask web app to let users report waste with a photo + description, cho
 - **Track status** by **Tracking ID**
 - **Admin dashboard**
   - View pending/in-progress/resolved report counts
-  - Update status and optionally upload a cleanup verification image
+  - Update status and optionally upload a cleanup verification Image
 
 ---
 
@@ -121,4 +121,3 @@ On the report form you can:
 ## License
 
 Add a license file if needed. (Not specified in this repository.)
-
